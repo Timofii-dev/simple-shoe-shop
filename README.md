@@ -1,20 +1,21 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+На сайте есть:
+ каталог обуви,
+ фильтр по категориям,
+ сортировка товаров,
+ карточки товаров,
+ рейтинг и цены,
+ современный минималистичный дизайн.
+ 
+Технологии:
+React,
+TypeScript,
+Vite,
+CSS / SCSS,
+Responsive Design,
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/76106b2d-9460-492e-bd82-e17c38fa4dc3
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Функционал: 
+ Просмотр каталога товаров,
+ Фильтрация по категориям,
+ Сортировка товаров,
+ Красивые карточки товаров,
+ Минималистичный UI,
