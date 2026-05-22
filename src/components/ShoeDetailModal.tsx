@@ -86,7 +86,7 @@ const SHOE_SPECS: Record<string, ShoeSpecs> = {
 };
 
 const FALLBACK_SPECS: ShoeSpecs = {
-  brand: 'Studio Boutique',
+  brand: 'STEP',
   season: 'Цілорічний',
   material: 'Натуральна шкіра',
   lining: "М'який текстиль",
@@ -182,11 +182,11 @@ export default function ShoeDetailModal({ shoe, onClose, onAddToCart }: ShoeDeta
 
                 <div className="mt-4 flex items-baseline gap-3">
                   <span className="font-display text-2xl font-semibold text-stone-950">
-                    {shoe.price.toLocaleString('ru-RU')} грн
+                    {shoe.price.toLocaleString('uk-UA')} грн
                   </span>
                   {shoe.originalPrice && (
                     <span className="text-sm text-stone-400 line-through font-light">
-                      {shoe.originalPrice.toLocaleString('ru-RU')} грн
+                      {shoe.originalPrice.toLocaleString('uk-UA')} грн
                     </span>
                   )}
                 </div>
@@ -341,7 +341,7 @@ export default function ShoeDetailModal({ shoe, onClose, onAddToCart }: ShoeDeta
                               <Check className="h-4 w-4" /> Додано до кошика
                             </>
                           ) : (
-                            <>До кошика - {(shoe.price * quantity).toLocaleString('ru-RU')} грн</>
+                            <>До кошика - {(shoe.price * quantity).toLocaleString('uk-UA')} грн</>
                           )}
                         </button>
                       </div>
