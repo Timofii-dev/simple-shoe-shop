@@ -414,14 +414,7 @@ export default function App() {
             </div>
           </div>
 
-          <div className="mt-12 flex flex-col items-center justify-between gap-4 border-t border-stone-100 pt-6 text-[10px] font-light uppercase tracking-wider text-stone-400 sm:flex-row">
-            <p>© {new Date().getFullYear()} STEP Footwear.</p>
-            <div className="flex gap-4">
-              <span className="cursor-pointer hover:text-stone-850">Умови покупки</span>
-              <span className="cursor-pointer hover:text-stone-850">Політика конфіденційності</span>
-            </div>
-          </div>
-        </div>
+
       </footer>
 
       <ShoeDetailModal
