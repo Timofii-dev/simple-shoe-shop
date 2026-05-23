@@ -6,7 +6,7 @@
   --font-display: "Space Grotesk", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
 
-  /* Custom Clean Minimalism Stone Brand Colors */
+  
   --color-brand-50: #fafaf9;
   --color-brand-100: #f5f5f4;
   --color-brand-600: #1c1917;
@@ -22,7 +22,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Custom scrollbar matching clean design */
+
 ::-webkit-scrollbar {
   width: 5px;
   height: 5px;
