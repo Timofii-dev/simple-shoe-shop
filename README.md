@@ -1,21 +1,24 @@
-На сайте есть:
- каталог обуви,
- фильтр по категориям,
- сортировка товаров,
- карточки товаров,
- рейтинг и цены,
- современный минималистичный дизайн.
- 
-Технологии:
+The website includes:
+
+a shoe catalog,
+category filtering,
+product sorting,
+product cards,
+ratings and prices,
+a modern minimalist design.
+
+Technologies:
+
 React,
 TypeScript,
 Vite,
 CSS / SCSS,
-Responsive Design,
+Responsive Design.
 
-Функционал: 
- Просмотр каталога товаров,
- Фильтрация по категориям,
- Сортировка товаров,
- Красивые карточки товаров,
- Минималистичный UI,
+Features:
+
+browsing the product catalog,
+filtering by categories,
+sorting products,
+clean and attractive product cards,
+minimalist UI.
