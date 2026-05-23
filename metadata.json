@@ -1,6 +1,6 @@
 {
   "name": "Simple Shoe Shop",
-  "description": "Простой и элегантный магазин мужской и женской обуви с фильтрами, корзиной и детальным просмотром.",
+  "description": "Simple and sun-protective store for men's and women's shoes with filters, shopping cart and detailed view",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
